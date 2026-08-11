@@ -9,14 +9,22 @@
 
 ### 🚀 About Me
 
-- 🎓 Final-year **B.Tech CSE** student, APJ Abdul Kalam Technological University
-- 💻 Passionate about building clean, responsive web apps
-- 🌱 Currently strengthening backend skills with **Django** & **Python Full Stack**
-- 🔭 Looking for **Frontend / Full Stack Developer** opportunities
-- 📍 Based in Kerala, India
-- 📫 Reach me: [LinkedIn](#) • [arshas060104@gmail.com](#)
+<p align="center">
+  <b>💻 Frontend & Full Stack Developer | ⚛️ React.js | ▲ Next.js | 🐍 Django</b>
+</p>
 
----
+* 🎓 **B.Tech Computer Science Engineering** graduate from **APJ Abdul Kalam Technological University**
+* 💡 Passionate about turning ideas into **clean, responsive & user-friendly web applications**
+* ⚛️ Experienced in building modern interfaces with **React.js, Next.js, JavaScript & Tailwind CSS**
+* 🐍 Exploring **Python, Django & REST APIs** to strengthen my full-stack development skills
+* 🧩 Interested in **scalable applications, APIs, databases & problem solving**
+* 🚀 Currently building projects to grow as a **Full Stack Developer**
+* 💼 Open to opportunities in **Frontend & Full Stack Development**
+* 📍 **Kerala, India 🇮🇳**
+* 📫 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/arsha-s-07997b2a1) • [Email](mailto:arshas060104@gmail.com)
+
+> ✨ **I don't just write code — I build experiences, solve problems, and keep learning.**
+
 
 ### 🛠️ Tech Stack
 
