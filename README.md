@@ -1,145 +1,87 @@
-# 👋 Hi, I'm Arsha S
-
-### 💻 Full-Stack Developer | React.js | Django | Next.js
-
-I'm a passionate **Computer Science Engineer** interested in building modern, responsive, and scalable web applications. I enjoy developing both frontend interfaces and backend systems using modern technologies.
-
----
-
-## 🚀 About Me
-
-* 🎓 Computer Science Engineering Graduate
-* 💻 Interested in **Full-Stack Web Development**
-* ⚛️ Building modern UIs with **React.js & Next.js**
-* 🐍 Developing backend applications using **Python & Django**
-* 🗄️ Working with **SQL, SQLite & MySQL**
-* 🎨 Creating responsive interfaces using **Tailwind CSS**
-* 🔧 Using **Git & GitHub** for version control
-* 🌱 Continuously learning and improving my development skills
-
----
-
-## 🛠️ Tech Stack
-
-### 💻 Frontend
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=next.js\&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
-
-### 🐍 Backend
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge\&logo=django\&logoColor=white)
-
-### 🗄️ Database
-
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-
-### 🔧 Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)
-
----
-
-## 📌 Featured Projects
-
-### 🎬 MovieHub — React Movie Application
-
-A modern movie discovery web application built using React.js.
-
-**Features:**
-
-* 🎥 Popular Movies
-* 🔎 Movie Search
-* ⭐ Ratings
-* 📅 Release Dates
-* ❤️ Favorites
-* 📄 Movie Details
-* 📱 Responsive Design
-* 🎨 Tailwind CSS UI
-
-**Tech:** React.js • JavaScript • Tailwind CSS • React Router • TMDB API
-
----
-
-### 🧾 E-Bill Smart — Smart Billing System
-
-A web-based smart billing system designed to simplify checkout and reduce waiting time.
-
-**Features:**
-
-* 📱 QR/Barcode Product Scanning
-* 🛒 Virtual Shopping Cart
-* 🧾 Automatic Bill Generation
-* 🤖 Product Recommendations
-* 🔐 Secure Web Communication
-
-**Tech:** Python • Django • SQLite • HTML • CSS • JavaScript • Machine Learning
-
----
-
-## 📚 Currently Learning
-
-```text
-⚛️ React.js
-▲ Next.js
-🐍 Django
-🔗 REST APIs
-💻 Full-Stack Development
-🧠 Data Structures & Algorithms
-🗄️ Database Management
-```
-
----
-
-## 🐍 GitHub Contribution Snake
+<h1 align="center">Hi 👋, I'm Arsha S</h1>
+<h3 align="center">Frontend & Full Stack Developer | React.js • Django • Next.js</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/arshasaji4/arshasaji4/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=500&lines=Frontend+Developer;React.js+%7C+Next.js+Enthusiast;Full+Stack+(React+%2B+Django);Always+Learning+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
 ---
 
-## 📊 GitHub Stats
+### 🚀 About Me
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+- 🎓 Final-year **B.Tech CSE** student, APJ Abdul Kalam Technological University
+- 💻 Passionate about building clean, responsive web apps
+- 🌱 Currently strengthening backend skills with **Django** & **Python Full Stack**
+- 🔭 Looking for **Frontend / Full Stack Developer** opportunities
+- 📍 Based in Kerala, India
+- 📫 Reach me: [LinkedIn](#) • [arshas060104@gmail.com](#)
+
+---
+
+### 🛠️ Tech Stack
+
+**Frontend**
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" alt="Top Languages" />
+**Backend**
+<p>
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
+
+**Database & Tools**
+<p>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
 ---
 
-## 🎯 Career Goal
+### 📌 Featured Projects
 
-> To become a skilled **Full-Stack Developer** and build scalable, user-friendly applications using modern frontend and backend technologies.
-
----
-
-## 🤝 Connect With Me
-
-💼 **LinkedIn:** Add your LinkedIn profile
-📧 **Email:** Add your email
-💻 **GitHub:** `@YOUR_USERNAME`
+- **[Labour Connect](#)** — React-based platform connecting laborers with service seekers, with skill/location-based search and booking.
+- **[E-Bill Smart System](#)** — Automated digital billing app with calculation module, dashboard, and MySQL/payment gateway integration.
+- **[Weather Dashboard](#)** — OpenWeather API-driven dashboard with Chart.js visualizations, dark/light mode, and localStorage search history.
 
 ---
 
-## ✨ Quote
+### 📊 GitHub Stats
 
-> **"Code. Learn. Build. Repeat."** 🚀
 
----
 
 <p align="center">
-  ⭐ Thanks for visiting my profile! ⭐
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=arshasaji4&theme=tokyonight&hide_border=true" />
 </p>
 
+---
+
+### 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
+</p>
+
+
+> ⚙️ **Setup note:** The snake image above will render once you add the GitHub Action below to a repo named exactly `arshasaji4` (your username) — this is your GitHub **profile repo**.
+
+---
+
+### 🔗 Connect with me
+
+<p align="center">
+  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/arshasaji4"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
+
+<p align="center"><i>⭐️ From <a href="https://github.com/arshasaji4">arshasaji4</a></i></p>
